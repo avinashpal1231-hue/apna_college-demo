@@ -1,2 +1,3 @@
-# apna_college-demo
+  # apna_college-demo
 THIS IS MY FIRST GIT REPOSITORY
+AUTHOR - AVINASH PAL 
